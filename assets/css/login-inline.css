@@ -1,0 +1,46 @@
+
+        /* ART CARE - PASTEL YELLOW LOGIN THEME */
+
+        body.auth {
+            background: #F5D76E !important;
+        }
+
+        /* LEFT LOGIN PANEL */
+        body.auth .hero {
+            background: #F5D76E !important;
+            color: #3D3525 !important;
+        }
+
+        body.auth .hero h1,
+        body.auth .hero p,
+        body.auth .hero small,
+        body.auth .hero .brand {
+            color: #3D3525 !important;
+        }
+
+        /* RIGHT LOGIN PANEL */
+        body.auth .auth-form {
+            background: #FFFDF2 !important;
+        }
+
+        body.auth .auth-form h1 {
+            color: #3D3525 !important;
+        }
+
+        /* LOGIN BUTTON */
+        body.auth .auth-form button {
+            background: #F5D76E !important;
+            color: #3D3525 !important;
+            border-color: #F5D76E !important;
+        }
+
+        body.auth .auth-form button:hover {
+            background: #E8C65B !important;
+        }
+
+        /* INPUT FOCUS */
+        body.auth input:focus {
+            border-color: #F5D76E !important;
+            outline-color: #F5D76E !important;
+        }
+    

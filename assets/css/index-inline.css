@@ -1,0 +1,32 @@
+
+        .logout-btn {
+            display: block;
+            margin-top: 14px;
+            padding: 11px 12px;
+            color: #a94442;
+            text-decoration: none;
+            border-radius: 8px;
+            font-size: 14px;
+            transition: background 0.2s;
+        }
+
+        .logout-btn:hover {
+            background: #fff0ed;
+            color: #8b2926;
+        }
+
+        .sidebar-bottom {
+            padding-bottom: 20px;
+        }
+
+        .sidebar-bottom small {
+            display: block;
+            margin-top: 5px;
+        }
+
+        @media print {
+            aside, .section-head button, form {
+                display: none !important;
+            }
+        }
+    
